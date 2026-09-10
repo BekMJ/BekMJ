@@ -1,7 +1,32 @@
-I’m a master's student in Electrical and Computer Engineering at the University of Oklahoma with a background in Computer Science and a strong focus on data science, embedded systems, and intelligent software development. Backed by a full scholarship and multiple honors—including the Young Aurora Award and the Mote Endowed Engineering Scholarship—I've built a portfolio that bridges academic rigor, impactful research, and real-world application.
+I build software for hardware that has to work in the real world: the embedded C
+running on the microcontroller, and the mobile app that talks to it over BLE.
 
-During my time at NovelSoft, I applied machine learning and data visualization techniques to drive operational efficiency and built tools like an OpenAI-powered chatbot and custom databases to support internal systems. As a research assistant, I've developed mobile apps for sensor integration, working on BLE-connected environmental devices, and contributed to methane emissions monitoring through software-hardware integration.
+I'm a master's student in Electrical and Computer Engineering at the University of
+Oklahoma, with a BS in Computer Science from OU and a full scholarship through both.
+I graduate in May 2027 and I'm looking for a full-time software or embedded
+engineering role.
 
-I’m also the co-founder and Software Lead of NexLuSense, a tech startup where we’re developing an autonomous three-legged scooter platform (OKE Ride) that leverages vision and GPS-based navigation. On campus, I’ve served as Head of the OU Computer Science Club and a leader in the AI/ML Club, promoting hands-on learning and community collaboration.
+CONNECTED SENSOR DEVICES
+As a graduate research assistant at OU, I develop BLE-connected environmental
+monitoring hardware and the iOS and Android apps that pair with it. For XHale, a
+connected health device, I wrote both the embedded firmware and the Android client.
+I also worked on methane emissions monitoring, handling the software-hardware
+integration, sensor calibration, and the data pipeline behind it.
 
-Fluent in English and Mongolian, with working knowledge of Japanese, I bring a global, interdisciplinary approach to every challenge. My toolkit includes Python, Java, React, Firebase, BLE, and cloud platforms, and I’m constantly exploring ways to build smarter systems that make a meaningful impact.
+AUTONOMOUS SYSTEMS
+I'm co-founder and Software Lead at NexLuSense, where we're building OKE Ride, an
+autonomous three-legged scooter that fuses computer vision and GPS into real-time
+navigation. I own the software and data side.
+
+DATA AND APPLICATIONS
+At NovelSoft I built predictive models, dashboards, and internal database systems,
+including an OpenAI-powered chatbot for internal support.
+
+I served as Head of the OU Computer Science Club and led initiatives in the AI/ML
+Club. Young Aurora Award recipient and Mote Endowed Engineering Scholar.
+
+Tools: C/C++, Python, Swift, Kotlin, Java, JavaScript, SQL. Embedded C, BLE,
+UART/I2C/SPI, RTOS, sensor calibration. React, Firebase, Docker, GCP, Git, CI/CD.
+
+I speak English and Mongolian fluently, plus some Japanese. Open to relocation
+anywhere in the US.
