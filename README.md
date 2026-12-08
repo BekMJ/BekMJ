@@ -1,32 +1,28 @@
-I build software for hardware that has to work in the real world: the embedded C
-running on the microcontroller, and the mobile app that talks to it over BLE.
+### Hi, I'm Bek 👋
+I build software for hardware that has to work in the real world: the embedded C on the
+microcontroller and the iOS/Android app that talks to it over Bluetooth Low Energy.
 
-I'm a master's student in Electrical and Computer Engineering at the University of
-Oklahoma, with a BS in Computer Science from OU and a full scholarship through both.
-I graduate in May 2027 and I'm looking for a full-time software or embedded
-engineering role.
+M.S. Electrical & Computer Engineering @ University of Oklahoma (May 2027) · B.S. Computer Science (OU, 3.7)
+**Open to 2027 new grad embedded / firmware / software roles** · relocating anywhere in the US
 
-CONNECTED SENSOR DEVICES
-As a graduate research assistant at OU, I develop BLE-connected environmental
-monitoring hardware and the iOS and Android apps that pair with it. For XHale, a
-connected health device, I wrote both the embedded firmware and the Android client.
-I also worked on methane emissions monitoring, handling the software-hardware
-integration, sensor calibration, and the data pipeline behind it.
+#### Featured work
+| Project | What it is | Stack |
+|---|---|---|
+| [XHale firmware](https://github.com/BekMJ/NPL_LINUX) | Breath CO detector on a Nordic nRF52805: hardware-timed sampling, BME280 over I2C, custom GATT service | C · nRF52 · BLE |
+| [XHale Android](https://github.com/BekMJ/XHALE-HEALTH-ANDROID) | Companion app: live BLE readout, guided breath test, Firebase sync | Kotlin · BLE |
+| [AIMNet (App Store)](https://github.com/BekMJ/AIMnet) | iOS app for BLE methane/H2S gas sensors with session export | Swift · CoreBluetooth |
+| [OKE Ride Android](https://github.com/BekMJ/OKE-RIDE-ANDROID) | E-scooter rider app: live fleet over MQTT, ML Kit QR unlock | Kotlin · Compose · MQTT |
+| [OU Free Food](https://github.com/BekMJ/OUFreeFood) | Zero-server site, refreshed by a GitHub Actions scraper every 30 min | JS · GitHub Actions |
 
-AUTONOMOUS SYSTEMS
-I'm co-founder and Software Lead at NexLuSense, where we're building OKE Ride, an
-autonomous three-legged scooter that fuses computer vision and GPS into real-time
-navigation. I own the software and data side.
+#### Publications
+- **B. Mijiddorj** et al., *An Environment-Adaptive Low-Power IoT Architecture for Portable Smoking Detection with Real-Time Data Quality Assurance*, SSRN preprint, 2026 (first author)
+- Y. Yang et al., *Machine Learning-Enhanced NDIR Methane Sensing Solution for Robust Outdoor Continuous Monitoring Applications*, **Sensors** 25(24):7691, 2025
+- L. Mijiddorj et al., *Lightweight ML-Driven Monocular Sidewalk Path Extraction for Embedded Micromobility Navigation*, arXiv:2608.25178, 2026
+- Y. Yan et al., *A Locally Deployable Tool-Grounded LLM Multi-agent Framework for Automating Methane Emission Analysis and Reporting*, arXiv:2608.18473, 2026
 
-DATA AND APPLICATIONS
-At NovelSoft I built predictive models, dashboards, and internal database systems,
-including an OpenAI-powered chatbot for internal support.
+#### Toolbox
+**Embedded:** C/C++, nRF52, RTOS, Embedded Linux, I2C/SPI/UART/CAN, BLE GATT, JTAG/SWD, logic analyzer, sensor calibration
+**Mobile:** Swift/SwiftUI, Kotlin/Jetpack Compose, CoreBluetooth, Firebase
+**Data/ML:** Python, PyTorch/TensorFlow, OpenCV, SQL
 
-I served as Head of the OU Computer Science Club and led initiatives in the AI/ML
-Club. Young Aurora Award recipient and Mote Endowed Engineering Scholar.
-
-Tools: C/C++, Python, Swift, Kotlin, Java, JavaScript, SQL. Embedded C, BLE,
-UART/I2C/SPI, RTOS, sensor calibration. React, Firebase, Docker, GCP, Git, CI/CD.
-
-I speak English and Mongolian fluently, plus some Japanese. Open to relocation
-anywhere in the US.
+📫 asku.0319@gmail.com · [LinkedIn](https://www.linkedin.com/in/bilguunzaya-mijiddorj-130155250/)
