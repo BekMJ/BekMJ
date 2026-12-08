@@ -12,7 +12,7 @@ M.S. Electrical & Computer Engineering @ University of Oklahoma (May 2027) · B.
 | [XHale Android](https://github.com/BekMJ/XHALE-HEALTH-ANDROID) | Companion app: live BLE readout, guided breath test, Firebase sync | Kotlin · BLE |
 | [AIMNet (App Store)](https://github.com/BekMJ/AIMnet) | iOS app for BLE methane/H2S gas sensors with session export | Swift · CoreBluetooth |
 | [OKE Ride Android](https://github.com/BekMJ/OKE-RIDE-ANDROID) | E-scooter rider app: live fleet over MQTT, ML Kit QR unlock | Kotlin · Compose · MQTT |
-| [Mongolish](https://github.com/BekMJ/mongolish) | Mongolian/English language-learning app: offline-first lessons, Supabase auth and sync | TypeScript · Expo · Supabase |
+| [Mongolish](https://github.com/BekMJ/mongolish) | Mongolian/English language-learning app: guided onboarding, lessons and progress paths, Supabase auth and sync | TypeScript · Expo · Supabase |
 | [FreshTrack](https://github.com/BekMJ/FreshTrack) | iOS grocery tracker: barcode lookup, on-device receipt reading, going-bad alerts | Swift · SwiftUI · SwiftData |
 | [OU Free Food](https://github.com/BekMJ/OUFreeFood) | Zero-server site, refreshed by a GitHub Actions scraper every 30 min | JS · GitHub Actions |
 
